@@ -1,8 +1,6 @@
-Claro, te ayudo a detallar el apartado de **Enlaces de interés** para tu proyecto. He revisado el enlace que me has enviado y te explico su contenido y cómo puedes presentarlo junto a otros recursos útiles.
 
----
 
-### 1. Enlaces de interés (detallado)
+# ### 1. Enlaces de interés
 
 Aquí tienes una propuesta de cómo presentar cada enlace, explicando su contenido y su utilidad para el proyecto:
 
