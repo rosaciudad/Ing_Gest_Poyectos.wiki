@@ -1,4 +1,4 @@
-# **RESUMEN DE CONTENIDOS**
+# <h1 align="center">**RESUMEN DE CONTENIDOS**</h1>
 
 La gestión de proyectos a lo largo de la historia se ha visto marcada por **dos hitos** principales: **la revolución Industrial y la conferencia de la OTAN de 1968**. Ambos eventos impulsaron el desarrollo de dos metodologías de trabajo: la **gestión de proyectos predictiva y la ingeniería de software,** respectivamente. Aunque presentaban sus diferencias, compartían una misma perspectiva: una gestión predictiva centrada en la **planificación y control**, orientada al cumplimiento de **plazos y presupuestos** fijados desde el inicio. 
 
@@ -9,7 +9,7 @@ Dentro de las metodologías ágiles, **Scrum** se consolida como uno de los mode
 ***
 
 
-# **GLOSARIO DE TÉRMINOS**
+# <h1 align="center">**GLOSARIO DE TÉRMINOS**</h1>
 **1. Gestión de proyectos:**
 Disciplina centrada en la planificación, organización y gestión de recursos para poder alcanzar los objetivos definidos en el proyecto. En entornos ágiles, evoluciona hacia la entrega continua de valor y la adaptación al cambio.
 
@@ -43,6 +43,43 @@ Principio ágil basado en perfeccionar de manera contínua productos, servicios 
 
 
 
-# **DIAGRAMA CONCEPTUAL**
-# **PREGUNTAS DE COMPRESIÓN**
-# **ENLACES DE INTERÉS**
+# <h1 align="center">**DIAGRAMA CONCEPTUAL**</h1>
+
+
+
+# <h1 align="center">**PREGUNTAS DE COMPRESIÓN**</h1>
+
+### ❓**1. ¿Cuál es la diferencia fundamental entre la gestión de proyectos predictiva y la gestión ágil?**
+
+La **_gestión predictiva_** (heredada de la Revolución Industrial) es un tipo de gestión que se centra en la planificación exhaustiva y, el control de presupuestos y plazos fijos, con el objetivo de garantizar su cumplimiento y funciona mejor en entornos estables. Por el contrario, la **_gestión ágil_** está diseñada para "empresas del conocimiento" en entornos inciertos; parte de un "mínimo viable" y se enfoca en la capacidad de responder rápidamente a los cambios y entregar resultados tangibles pronto.
+
+
+### 📜**2. ¿Cuáles son los cuatro valores fundamentales establecidos en el Manifiesto Ágil de 2001?**
+
+Los 17 profesionales del software que redactaron el manifiesto destacaron valorar:
+* A los individuos y su interacción, por encima de los procesos y las herramientas.
+* El software (o producto) que funciona por encima de la documentación exhaustiva.
+* La colaboración con el cliente por encima de la negociación contractual.
+* La respuesta al cambio por encima del seguimiento de un plan. 
+
+### 🛠️**3. ¿Por qué el desarrollo ágil prioriza el "producto que funciona" sobre la documentación detallada?**
+
+Porque observar prototipos y partes operativas del producto es más eficiente para generar un _feedback_ directo, enriquecedor e ideas que no pueden concebirse al inicio, al mismo tiempo que se desarrolla el producto, y en consecuencia redefinir y mejorar los requisitos de las partes que quedan. Una documentación demasiado detallada antes de empezar suele ser una pérdida de tiempo, ya que no aporta valor directo al producto, sino que crea barreras burocráticas y carece de la riqueza que aporta la comunicación directa y la interacción con el producto real. 
+
+### 🏉**4. Explica el origen del término "_scrum_" en el ámbito de la gestión y quiénes fueron sus principales impulsores.**
+
+El término de la palabra proviene del deporte, en concreto, del rugby, donde "_scrum_" define una formación en la que el equipo empuja unido para avanzar. En el Japón de los años 80, los investigadores Ikujiro Nonaka y Hirotaka Takeuchi lo usaron para describir una forma de trabajo en equipos autogestionados de empresas innovadoras. Más tarde, en 1995, Ken Schwaber formalizó el término "_scrum_" como una metodología específica para el desarrollo de software. 
+
+### ⚙️**5. ¿Qué características definen a Scrum como un modelo de desarrollo ágil según el manual?**
+
+Scrum es un modelo de desarrollo ágil que se caracteriza por el uso de **equipos autónomos** y **autogestionados **que comparten su conocimiento de forma abierta y aprenden juntos, una estrategia de **desarrollo incremental** en lugar de una planificación completa inicial del producto, el énfasis en el **conocimiento tácito**, talento y creatividad de las personas sobre la calidad de los procesos, y el **solapamiento de las fases de desarrollo** (trabajo concurrente) en lugar de un ciclo secuencial en cascada. 
+
+
+
+
+
+
+
+
+
+# <h1 align="center">**ENLACES DE INTERÉS**</h1>
