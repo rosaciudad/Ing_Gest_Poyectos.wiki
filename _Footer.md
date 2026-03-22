@@ -1,23 +1,18 @@
+# <h1 align="center">🔗 ENLACES DE INTERÉS</h1>
 
-#                                                               Enlaces de interés
+A lo largo de este proyecto hemos utilizado diversos recursos digitales que nos han ayudado a comprender los fundamentos de Scrum, manejar las herramientas de gestión y aplicar correctamente conceptos como epics, sprints y puntos de historia. A continuación se recogen los más relevantes, con una breve descripción de su contenido y del valor que han aportado al equipo.
 
-####   _Scrum Manager BoK (Body of Knowledge)_
-- **Enlace:** [https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK](https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK)
-- **Contenido:** Se trata de una completa base de conocimiento (wiki) en español sobre el marco de trabajo Scrum. Está estructurada por áreas como roles, eventos, artefactos, técnicas de estimación y escalado de Scrum. Es mantenida por Scrum Manager, una entidad de formación y certificación ampliamente utilizada en entornos profesionales.
-- **Interés para el proyecto:** Este recurso ha sido fundamental para comprender conceptos clave como la creación de **epics**, **sprints**, la asignación de **puntos de historia** y la gestión del **product backlog**. Al ser un material en español y de libre acceso, ha facilitado el aprendizaje homogéneo de todos los miembros del equipo y ha servido como referencia durante las reuniones de planificación y revisión de sprints.
+---
 
-####  _Guías oficiales de Jira Software (Atlassian)_
-- **Enlace:** [https://www.atlassian.com/es/software/jira/guides](https://www.atlassian.com/es/software/jira/guides)
-- **Contenido:** Guías paso a paso proporcionadas por Atlassian (creador de Jira) que cubren desde la creación de un proyecto y la configuración de tableros (Kanban/Scrum) hasta la gestión de incidencias, la generación de informes de evolución de sprints y la personalización de flujos de trabajo.
-- **Interés para el proyecto:** Ha sido la documentación principal para aprender a utilizar Jira de forma práctica: cómo crear tareas, asignarlas a usuarios, definir epics, organizar sprints, mover tareas entre columnas (Pendiente, En Progreso, Hecho) y generar los gráficos de evolución solicitados en el producto entregable.
+| Recurso | Enlace | Descripción e interés para el proyecto |
+| :--- | :--- | :--- |
+| **Scrum Manager BoK** | [https://www.scrummanager.com/bok/](https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK) | Base de conocimiento en español sobre Scrum, mantenida por Scrum Manager. Contiene artículos detallados sobre roles, eventos, artefactos, técnicas de estimación y escalado. Ha sido nuestra referencia principal para entender la teoría detrás de la creación de epics, la organización de sprints y el uso de puntos de historia. |
+| **Guías oficiales de Jira (Atlassian)** | [https://www.atlassian.com/es/software/jira/guides](https://www.atlassian.com/es/software/jira/guides) | Documentación oficial de Jira con tutoriales paso a paso. Cubre desde la creación de proyectos y tableros hasta la generación de informes de evolución de sprints. Nos ha servido para aprender a manejar la herramienta de forma práctica: asignar tareas, configurar flujos de trabajo y obtener los gráficos solicitados en la entrega. |
+| **Documentación de GitHub – Wikis** | [https://docs.github.com/es/communities/documenting-your-project-with-wikis](https://docs.github.com/es/communities/documenting-your-project-with-wikis) | Guía oficial de GitHub sobre cómo crear y mantener una wiki dentro de un repositorio. Explica la estructura de páginas, el uso de markdown y la colaboración. Ha sido clave para dar formato a la wiki del proyecto, donde reflejamos las lecturas del libro y la información según la plantilla requerida. |
+| **Guía de estimación con puntos de historia (Atlassian)** | [https://www.atlassian.com/es/agile/project-management/estimation](https://www.atlassian.com/es/agile/project-management/estimation) | Artículo especializado que explica qué son los puntos de historia, cómo se diferencian del tiempo y cómo utilizar escalas como Fibonacci para la estimación. Nos ayudó a realizar sesiones de *planning poker* internas y a asignar los puntos de historia de manera consensuada. |
+| **Planning Poker (herramienta complementaria)** | *Herramienta online utilizada por el equipo (por ejemplo, [planningpoker.com](https://www.planningpoker.com/))* | Plataforma o plantilla empleada para llevar a cabo la estimación colaborativa de tareas. Permitió que todos los miembros votaran simultáneamente y alcanzaran un consenso ágil, reforzando el principio de responsabilidad compartida en la estimación. |
 
-#### _Documentación de GitHub – Wikis_
-- **Enlace:** [https://docs.github.com/es/communities/documenting-your-project-with-wikis](https://docs.github.com/es/communities/documenting-your-project-with-wikis)
-- **Contenido:** Guía oficial de GitHub sobre cómo crear y mantener una wiki dentro de un repositorio. Explica cómo estructurar páginas, editar contenido, añadir enlaces y gestionar el historial de cambios.
-- **Interés para el proyecto:** Ha sido esencial para dar formato a la wiki del proyecto, donde debíamos reflejar las lecturas del libro y la información solicitada según la plantilla. Aseguró que todos los miembros del equipo supieran cómo colaborar en la wiki de forma sincronizada y con un formato común.
+---
 
-####  _Guía de estimación con puntos de historia (Atlassian)_
-- **Enlace:** [https://www.atlassian.com/es/agile/project-management/estimation](https://www.atlassian.com/es/agile/project-management/estimation)
-- **Contenido:** Artículo detallado de Atlassian sobre la estimación ágil. Explica qué son los puntos de historia, cómo diferenciarlos del tiempo, cómo utilizar la escala de Fibonacci para la votación y cómo evitar errores comunes en la estimación.
-- **Interés para el proyecto:** Nos permitió comprender y aplicar correctamente la asignación de puntos de historia a las tareas, uno de los requisitos centrales de la práctica. Facilitó la realización de sesiones de "planning poker" internas para consensuar el esfuerzo de cada tarea.
-
+> [!TIP]
+**¿Sabías que…?** La técnica *planning poker* fue creada por James Grenning en 2002 y popularizada por Mike Cohn. Su uso combinado con la escala de Fibonacci reduce el *sesgo de anclaje* y mejora la precisión de las estimaciones en equipos ágiles.
