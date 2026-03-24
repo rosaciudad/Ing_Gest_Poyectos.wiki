@@ -82,7 +82,7 @@ Scrum es un modelo de desarrollo ágil que se caracteriza por el uso de **equipo
 
 
 
-# <h1 align="center">**ENLACES DE INTERÉS**</h1>
+# <h1 align="center">**🔗 ENLACES DE INTERÉS**</h1>
 
 
 
