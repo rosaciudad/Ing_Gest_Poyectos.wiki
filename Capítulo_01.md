@@ -9,7 +9,7 @@ Dentro de las metodologías ágiles, **Scrum** se consolida como uno de los mode
 ***
 
 
-# <h1 align="center">**GLOSARIO DE TÉRMINOS**</h1>
+# <h1 align="center">**💬GLOSARIO DE TÉRMINOS**</h1>
 **1. Gestión de proyectos:**
 Disciplina centrada en la planificación, organización y gestión de recursos para poder alcanzar los objetivos definidos en el proyecto. En entornos ágiles, evoluciona hacia la entrega continua de valor y la adaptación al cambio.
 
@@ -43,11 +43,11 @@ Principio ágil basado en perfeccionar de manera contínua productos, servicios 
 
 
 
-# <h1 align="center">**DIAGRAMA CONCEPTUAL**</h1>
+# <h1 align="center">**🔬DIAGRAMA CONCEPTUAL**</h1>
 ![Haga clic aquí para ver el diagrama del capítulo 1](https://github.com/rosaciudad/Ing_Gest_Poyectos/blob/main/DIAGRAMA_01.drawio.png)
 
 
-# <h1 align="center">**PREGUNTAS DE COMPRESIÓN**</h1>
+# <h1 align="center">**🔎PREGUNTAS DE COMPRESIÓN**</h1>
 
 ### ❓**1. ¿Cuál es la diferencia fundamental entre la gestión de proyectos predictiva y la gestión ágil?**
 
