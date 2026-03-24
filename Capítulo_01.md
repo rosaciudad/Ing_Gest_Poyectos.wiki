@@ -44,7 +44,7 @@ Principio ágil basado en perfeccionar de manera contínua productos, servicios 
 
 
 # <h1 align="center">**🔬DIAGRAMA CONCEPTUAL**</h1>
-![Haga clic aquí para ver el diagrama del capítulo 1](https://github.com/rosaciudad/Ing_Gest_Poyectos/blob/main/DIAGRAMA_01.drawio.png)
+![Haga clic aquí para ver el diagrama del capítulo 1](https://github.com/rosaciudad/Ing_Gest_Poyectos/blob/main/DIAGRAMAS/DIAGRAMA_01.drawio.png)
 
 
 # <h1 align="center">**🔎PREGUNTAS DE COMPRESIÓN**</h1>
