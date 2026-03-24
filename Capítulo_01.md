@@ -1,4 +1,4 @@
-# <h1 align="center">**RESUMEN DE CONTENIDOS**</h1>
+# <h1 align="center">** 📖 RESUMEN DE CONTENIDOS**</h1>
 
 La gestión de proyectos a lo largo de la historia se ha visto marcada por **dos hitos** principales: **la revolución Industrial y la conferencia de la OTAN de 1968**. Ambos eventos impulsaron el desarrollo de dos metodologías de trabajo: la **gestión de proyectos predictiva y la ingeniería de software,** respectivamente. Aunque presentaban sus diferencias, compartían una misma perspectiva: una gestión predictiva centrada en la **planificación y control**, orientada al cumplimiento de **plazos y presupuestos** fijados desde el inicio. 
 
