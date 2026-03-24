@@ -1,4 +1,25 @@
 # <h1 align="center">🧩 SCRUM MASTER</h1>
+
+Somos el equipo 1 de trabajo del Grupo 101 de la Universidad de Burgos del Grado de Ingeniería de la Salud. 
+
+Nombre de los participantes y referencia al usuario de Github:
+* Rosa Isabel Ciudad (rgc1022).
+* Claudia Fernández Ruiz (cfr1012).
+* Nieves García Morquillas (ngm1028).
+* Maroua Zaroual Houbbi (mzh1001).
+
+Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
+
+Nuestras principales fuentes bibliográficas son:
+
+* Libro: [SCRUM Master](https://www.scrummanager.com/files/scrum_master.pdf)
+* Libro: [SCRUM y XP desde las trincheras](http://www.proyectalis.com/wp-content/uploads/2008/02/scrum-y-xp-desde-las-trincheras.pdf)
+* [Agile Alliance](https://agilealliance.org/)
+
+
+
+
+
 # <h1 align="center">🛡️ Proyecto: Certificación Scrum Master</h1>
 "La agilidad es la capacidad de responder rápido en escenarios de trabajo inciertos y cambiantes."
 
