@@ -72,7 +72,7 @@ El término de la palabra proviene del deporte, en concreto, del rugby, donde "_
 
 ### ⚙️**5. ¿Qué características definen a Scrum como un modelo de desarrollo ágil según el manual?**
 
-Scrum es un modelo de desarrollo ágil que se caracteriza por el uso de **equipos autónomos** y **autogestionados **que comparten su conocimiento de forma abierta y aprenden juntos, una estrategia de **desarrollo incremental** en lugar de una planificación completa inicial del producto, el énfasis en el **conocimiento tácito**, talento y creatividad de las personas sobre la calidad de los procesos, y el **solapamiento de las fases de desarrollo** (trabajo concurrente) en lugar de un ciclo secuencial en cascada. 
+Scrum es un modelo de desarrollo ágil que se caracteriza por el uso de **equipos autónomos** y **autogestionados** que comparten su conocimiento de forma abierta y aprenden juntos, una estrategia de **desarrollo incremental** en lugar de una planificación completa inicial del producto, el énfasis en el **conocimiento tácito**, talento y creatividad de las personas sobre la calidad de los procesos, y el **solapamiento de las fases de desarrollo** (trabajo concurrente) en lugar de un ciclo secuencial en cascada. 
 
 
 
