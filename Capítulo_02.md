@@ -1,7 +1,7 @@
 # 📖RESUMEN DE CONTENIDOS
 # 💬GLOSARIO DE TÉRMINOS
 # 🔬DIAGRAMA CONCEPTUAL
-<img width="1246" height="711" alt="image" src="https://github.com/user-attachments/assets/79b1896a-5cfa-491b-b724-a204fa46514c" />
+<img width="1220" height="710" alt="image" src="https://github.com/user-attachments/assets/fb8621be-b4b7-4406-8312-11a40fec0b4b" />
 
 # 🔎PREGUNTAS DE COMPRESIÓN
 # 🔗ENLACES DE INTERÉS
