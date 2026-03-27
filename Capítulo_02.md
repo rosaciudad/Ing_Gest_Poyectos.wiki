@@ -18,7 +18,7 @@ El ciclo estándar de scrum se compone de los siguientes elementos esenciales:
 -	**Retrospectiva del sprint:** reunión que se realiza tras la revisión de cada sprint de duración de una a tres horas, en la que, se analiza el «cómo» mejorar la forma de trabajar, identificando fortalezas y debilidades. 
 
 <p align="center">
-  <img scr="" width="500">
+  <img scr="https://github.com/rosaciudad/Ing_Gest_Poyectos/blob/main/CicloScrum.png" width="500">
 </p>
 
 
