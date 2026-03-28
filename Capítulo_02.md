@@ -1,4 +1,4 @@
-# 📖RESUMEN DE CONTENIDOS
+# <h1 align="center">📖RESUMEN DE CONTENIDOS
 
 ## <h2 align="center">EL CICLO SCRUM</h2>
 El ciclo estándar de scrum se compone de los siguientes elementos esenciales:
