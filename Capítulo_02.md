@@ -51,6 +51,8 @@ El ciclo estándar de scrum se compone de los siguientes elementos esenciales:
 
 # 💬GLOSARIO DE TÉRMINOS
 # 🔬DIAGRAMA CONCEPTUAL
+<img width="1244" height="728" alt="DIAGRAMA_02 drawio" src="https://github.com/user-attachments/assets/a94bd2a4-bdd0-4180-ba76-dcb83033e56f" />
+
 
 
 
