@@ -1,13 +1,13 @@
-# 📖RESUMEN DE CONTENIDOS
+# <h1 align="center">📖RESUMEN DE CONTENIDOS
 
-# 💬GLOSARIO DE TÉRMINOS
+# <h1 align="center">💬GLOSARIO DE TÉRMINOS
 
-# 🔬DIAGRAMA CONCEPTUAL
+# <h1 align="center">🔬DIAGRAMA CONCEPTUAL
 <img width="1204" height="714" alt="DIAGRAMA_02 drawio" src="https://github.com/user-attachments/assets/77bd8f4d-98d3-4a9a-9308-bd384e2495f5" />
 
-# 🔎PREGUNTAS DE COMPRESIÓN
+# <h1 align="center">🔎PREGUNTAS DE COMPRESIÓN
 
-# 🔗ENLACES DE INTERÉS
+# <h1 align="center">🔗ENLACES DE INTERÉS
 A lo largo de este tercer capítulo se han tratado aspectos importantes de la metodología SCRUM, poniendo el foco en los principios y valores de esta metodología. De esta forma, se definen aspectos como las prácticas, eventos y roles que conviene llevar a cabo en su ejecución. En estos enlaces se proporciona material adicional para indagar aún más en estos aspectos concretos y dominar al 100% los principios y valores SCRUM.
 
 ---
