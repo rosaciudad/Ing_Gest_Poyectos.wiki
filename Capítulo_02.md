@@ -72,4 +72,12 @@ Acuerdo común y compartido por todo el equipo que establece los criterios de ca
 <img width="1244" height="728" alt="DIAGRAMA_02 drawio" src="https://github.com/user-attachments/assets/c6e6cdd8-3103-4417-aaa0-60f47e1ee770" />
 
 # <h1 align="center">🔎PREGUNTAS DE COMPRESIÓN
+
+
+
+
+
+
+
+
 # <h1 align="center">🔗ENLACES DE INTERÉS
