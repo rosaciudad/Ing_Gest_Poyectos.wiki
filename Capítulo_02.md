@@ -72,12 +72,22 @@ Acuerdo común y compartido por todo el equipo que establece los criterios de ca
 <img width="1244" height="728" alt="DIAGRAMA_02 drawio" src="https://github.com/user-attachments/assets/c6e6cdd8-3103-4417-aaa0-60f47e1ee770" />
 
 # <h1 align="center">🔎PREGUNTAS DE COMPRESIÓN
+### 📑 1. ¿En qué se diferencia la pila del producto de la pila del sprint?
+La **Pila del Producto** (_Product Backlog_) es el inventario de requisitos desde la visión del cliente y contiene información viva, en continua evolución. Su objetivo es describir el estado que tendrá el producto en el futuro y que dibuja la visión compartida por el equipo para planificar. Por el contrario, la **Pila del Sprint** (_Sprint Backlog_) es el territorio del equipo y contiene la lista detallada de tareas necesarias para construir el incremento de ese ciclo específico, incluyendo el esfuerzo estimado para cada una. 
 
+### 🔍 2. ¿Cuál es la diferencia fundamental entre el objetivo de la revisión del sprint y la retrospectiva del sprint?
+La **revisión del sprint** se centra en analizar el "qué" se está construyendo, el producto. Es una reunión para inspeccionar el incremento generado y obtener feedback sobre el producto para revisar la pila del producto. Por su parte, la **retrospectiva del sprint** se centra en el "cómo", el marco de trabajo. En esta reunión el equipo reflexiona sobre su forma de trabajar (sus procesos, herramientas y relaciones) para identificar fortalezas y planificar acciones de mejora continua sobre los puntos débiles. 
 
+### ⏳ 3. ¿Qué es el "_timeboxing_" y cuál es la duración recomendada para un sprint?
+El _timeboxing_ consiste en la división del trabajo en sprints, que tienen una duración fija y constante para las diferentes etapas de trabajo, lo que permite mantener un ritmo de avance continuo. Para un sprint, se recomienda una duración inferior a un mes (generalmente entre 1 y 4 semanas) y nunca mayor a 6 semanas. Al ser el evento contenedor, marca también el ritmo para las reuniones de planificación, revisión y retrospectiva.
 
+### 🐷 4. Explique la diferencia entre personas "comprometidas" e "implicadas" mediante la metáfora del cerdo y la gallina. 
+En el contexto de Scrum, los **comprometidos** ("cerdos") son quienes intervienen directamente en la construcción del producto, asumiendo el riesgo total. Los **implicados** ("gallinas") son partes interesadas, como gerencia o marketing, que asesoran u observan pero no ejecutan el trabajo. La historia ilustra que, en un plato de "huevos con jamón", la gallina solo se implica, pero el cerdo está realmente comprometido. 
 
-
-
-
+### 🗺️ 5. ¿Qué tres preguntas fundamentales debe responder la reunión de planificación del sprint?
+La reunión de planificación del sprint (Sprint Planning) sebe dar respuesta a:
+- **¿Por qué es valioso este sprint?**: donde el propietario del producto expone el incremento de valor esperado para definir el objetivo del sprint.
+- **¿Qué se puede hacer en el sprint?**: donde los desarrolladores seleccionan los elementos de la pila del producto a realizar. 
+- **¿Cómo se va a realizar el trabajo seleccionado?**: donde los desarrolladores descomponen cada elemento de la pila del producto (los requisitos) en tareas diarias de menor tamaño para crear la pila del sprint. 
 
 # <h1 align="center">🔗ENLACES DE INTERÉS
