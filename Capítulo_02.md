@@ -68,7 +68,8 @@ Reunión breve de máximo 15 minutos donde los desarrolladores sincronizan sus a
 
 Acuerdo común y compartido por todo el equipo que establece los criterios de calidad que debe cumplir un incremento para considerarse terminado. Garantiza la transparencia sobre qué trabajo se ha completado realmente y es entregable.
 
-
+# <h1 align="center">🔬DIAGRAMA CONCEPTUAL
+<img width="1244" height="728" alt="DIAGRAMA_02 drawio" src="https://github.com/user-attachments/assets/c6e6cdd8-3103-4417-aaa0-60f47e1ee770" />
 
 # <h1 align="center">🔎PREGUNTAS DE COMPRESIÓN
 # <h1 align="center">🔗ENLACES DE INTERÉS
