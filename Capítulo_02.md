@@ -85,7 +85,7 @@ El _timeboxing_ consiste en la división del trabajo en sprints, que tienen una 
 En el contexto de Scrum, los **comprometidos** ("cerdos") son quienes intervienen directamente en la construcción del producto, asumiendo el riesgo total. Los **implicados** ("gallinas") son partes interesadas, como gerencia o marketing, que asesoran u observan pero no ejecutan el trabajo. La historia ilustra que, en un plato de "huevos con jamón", la gallina solo se implica, pero el cerdo está realmente comprometido. 
 
 ### 🗺️ 5. ¿Qué tres preguntas fundamentales debe responder la reunión de planificación del sprint?
-La reunión de planificación del sprint (Sprint Planning) sebe dar respuesta a:
+La reunión de planificación del sprint (_Sprint Planning_) sebe dar respuesta a:
 - **¿Por qué es valioso este sprint?**: donde el propietario del producto expone el incremento de valor esperado para definir el objetivo del sprint.
 - **¿Qué se puede hacer en el sprint?**: donde los desarrolladores seleccionan los elementos de la pila del producto a realizar. 
 - **¿Cómo se va a realizar el trabajo seleccionado?**: donde los desarrolladores descomponen cada elemento de la pila del producto (los requisitos) en tareas diarias de menor tamaño para crear la pila del sprint. 
