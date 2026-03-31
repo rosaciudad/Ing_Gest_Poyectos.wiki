@@ -91,6 +91,7 @@ La reunión de planificación del sprint (_Sprint Planning_) sebe dar respuesta 
 - **¿Cómo se va a realizar el trabajo seleccionado?**: donde los desarrolladores descomponen cada elemento de la pila del producto (los requisitos) en tareas diarias de menor tamaño para crear la pila del sprint. 
 
 # <h1 align="center">🔗ENLACES DE INTERÉS
+
 Durante este Sprint se ha recopilado material complementario de interés que puede ayudarnos a comprender en mayor profundidad el contenido del capítulo 2.
 ---
 
