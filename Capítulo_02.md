@@ -92,7 +92,7 @@ La reunión de planificación del sprint (_Sprint Planning_) sebe dar respuesta 
 
 # <h1 align="center"> 🔗ENLACES DE INTERÉS
 
-Durante este Sprint se ha recopilado material complementario de interés que puede ayudarnos a comprender en mayor profundidad el contenido del capítulo 2.
+### Durante este Sprint se ha recopilado material complementario de interés que puede ayudarnos a comprender en mayor profundidad el contenido del capítulo 2.
 ---
 
 | Recurso | Enlace | Descripción e interés para el proyecto |
