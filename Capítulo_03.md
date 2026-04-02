@@ -28,9 +28,9 @@ La metodología SCRUM se basa en 8 principios fundamentales que posibilitan su f
 Los diferentes roles que podemos encontrar en un proyecto SCRUM son:
 * **Propietario del producto:** Es quien gestiona la pila del producto y prioriza los requisitos, con actitud proactiva y realizando cambios cuando lo estime necesario. Su actitud es necesaria para facilitar una comunicación honesta y fluida.
 * **Desarrolladores:** Generalmente, se trata de un equipo de personas responsables de producir un incremento para el cliente con cada iteración. Deben mantener un ritmo de trabajo sostenible y aplicar una mirada crítica sobre su modo de trabajo para mejorar sus resultados y sus métodos. Además, siempre deberán tener en cuenta que trabajan en equipo y no de manera individual.
-* **Scrum master:** Es quien garantiza que el SCRUM funcione, moderando las reuniones de scrum diario y gestionando la resolución de los problemas identificados en éstas. Agrupar la responsabilidad del funcionamiento de scrum en este rol es aconsejable, especialmente, cuando el propietario del producto o el equipo tienen poca experiencia utilizando ésta metodología de gestión de proyectos, o en organizaciones grandes, en las que la plantilla puede rotar a menudo y es común que se formen nuevos empleados cada poco tiempo.
+* **Scrum master:** Es quien garantiza que el SCRUM funcione, moderando las reuniones de scrum diario y gestionando la resolución de los problemas identificados en estas. Agrupar la responsabilidad del funcionamiento de scrum en este rol es aconsejable, especialmente, cuando el propietario del producto o el equipo tienen poca experiencia utilizando esta metodología de gestión de proyectos, o en organizaciones grandes, en las que la plantilla puede rotar a menudo y es común que se formen nuevos empleados cada poco tiempo.
 
-### 🧩 3. ¿Cuáles son los principales artefactos que facilitan el desarrollo de los principios ágiles y cómo se relacionan éstos con los principios fundamentales de SCRUM?
+### 🧩 3. ¿Cuáles son los principales artefactos que facilitan el desarrollo de los principios ágiles y cómo se relacionan estos con los principios fundamentales de SCRUM?
 Los principales artefactos que facilitan el desarrollo de los principios ágiles son:
 * **Pila del producto:** 
 > - **Entrega de valor**: Hace posible asumir la variabilidad del entorno de negocio del cliente y dedicar más esfuerzo a las historias más valiosas según las circunstancias. 
@@ -40,18 +40,18 @@ Los principales artefactos que facilitan el desarrollo de los principios ágiles
 > - **Desarrollo iterativo e incremental:** Delimita el trabajo de un sprint y nos ayuda a establecer el ritmo de avance.
 > - **Operativa visible:** Es una herramienta de comunicación interna para el equipo, que puede ser accedida por todos y permite conocer el estado de un Sprint de forma rápida y fácil.
 * **Incremento:** 
-> - **Entrega de valor**:Se presenta una parte del producto terminada al final de cada incremento para comprobar si se está generando valor. 
+> - **Entrega de valor**: Se presenta una parte del producto terminada al final de cada incremento para comprobar si se está generando valor. 
 > - **Desarrollo iterativo e incremental:** Estas entregas permiten marcar el pulso de avance. 
 ###  📚 4. ¿Cuáles son y en qué consisten los principales eventos que deben darse durante el desarrollo de un proyecto SCRUM?
 Los eventos más destacables que se producen durante un proyecto SCRUM y que facilitan el desarrollo de los diferentes principios sobre los que se asienta esta metodología son:
-* **Sprint:** Puede definirse como la unidad básica de tiempo durante la que se construye cada incremento. Marca el ritmo de trabajo y permite la detección de impedimentos antes de que estos supongan un problema importante para la viabilidad del proyecto. Además, permite predecir la frecuencia de reuniones y de fechas de entrega, así como sincronizar el trabajo de diferentes equipos a través del timeboxing (Ver capítulo 2). En definitiva. el ritmo de avance en iteraciones breves facilita la identificación de hitos sobre los que reflexionar para mejorar la calidad del producto y la eficiencia de nuestros métodos de trabajo.
+* **Sprint:** Puede definirse como la unidad básica de tiempo durante la que se construye cada incremento. Marca el ritmo de trabajo y permite la detección de impedimentos antes de que estos supongan un problema importante para la viabilidad del proyecto. Además, permite predecir la frecuencia de reuniones y de fechas de entrega, así como sincronizar el trabajo de diferentes equipos a través del timeboxing (Ver capítulo 2). En definitiva, el ritmo de avance en iteraciones breves facilita la identificación de hitos sobre los que reflexionar para mejorar la calidad del producto y la eficiencia de nuestros métodos de trabajo.
 * **Reunión de planificación del sprint:**  Durante esta reunión el equipo y el propietario del producto comparten conocimiento y establecen los principios sobre los que se fundamentará el desarrollo del siguiente Sprint.
 * **Scrum diario**:  En esta reunión diaria el equipo comparte el estado en el que se encuentra su trabajo, aporta ideas y resuelve los impedimentos que hayan surgido.
 * **Revisión del sprint**: Se colabora con el product owner para  analizar el incremento generado y sacar conclusiones que ayuden a perfilar el siguiente sprint.
 * **Retrospectiva del Sprint:** Se analizan los métodos de trabajo utilizados durante el sprint para realizar posibles cambios que nos ayuden a optimizar el proceso.
 
 ### 📈 5. ¿Qué es el gráfico burn down y cómo se representaría en este el ritmo de avance perfecto?
-El <<gráfico burn down>> o <<gráfico de avance>> es una herramienta cuyo objetivo es monitorizar el avance realizado en cada sprint. Se actualiza de forma diaria permitiendo comprobar como cambia día a día el ritmo de trabajo y detectar desviaciones de manera temprana, pudiendo solucionarlas antes de que se conviertan en un problema. 
+El <<gráfico burn down>> o <<gráfico de avance>> es una herramienta cuyo objetivo es monitorizar el avance realizado en cada sprint. Se actualiza de forma diaria permitiendo comprobar cómo cambia día a día el ritmo de trabajo y detectar desviaciones de manera temprana, pudiendo solucionarlas antes de que se conviertan en un problema. 
 
 Teniendo en cuenta que el eje abscisas se representan los días restantes de sprint y en el de ordenadas el esfuerzo pendiente, el avance perfecto estaría marcado por la diagonal que reduce el esfuerzo pendiente de forma gradual hasta el último día previsto. Si la línea de avance se mantiene por encima de esta diagonal durante mucho tiempo es señal de que se ha subestimado el sprint.
 
