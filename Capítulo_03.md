@@ -58,8 +58,6 @@ Teniendo en cuenta que el eje abscisas se representan los días restantes de spr
 # <h1 align="center">🔗ENLACES DE INTERÉS
 
 Para complementar la información sobre los principios, valores y elementos de Scrum, temas principales abordados en este tercer capítulo, se han incorporado recursos externos de carácter académico y didáctico, que permiten reforzar su aplicación práctica desde diferentes perspectivas. Entre ellos se encuentran algunas guías, vídeos y herramientas útiles de trabajo.
----
-
 
 | Recurso | Enlace | Descripción e interés para el proyecto |
 | :--- | :--- | :--- |
