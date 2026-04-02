@@ -55,7 +55,7 @@ El <<gráfico burn down>> o <<gráfico de avance>> es una herramienta cuyo objet
 
 Teniendo en cuenta que el eje abscisas se representan los días restantes de sprint y en el de ordenadas el esfuerzo pendiente, el avance perfecto estaría marcado por la diagonal que reduce el esfuerzo pendiente de forma gradual hasta el último día previsto. Si la línea de avance se mantiene por encima de esta diagonal durante mucho tiempo es señal de que se ha subestimado el sprint.
 
-# <h1 align="center"> 🔗ENLACES DE INTERÉS
+# <h1 align="center">🔗ENLACES DE INTERÉS
 
 Para complementar la información sobre los principios, valores y elementos de Scrum, temas principales abordados en este tercer capítulo, se han incorporado recursos externos de carácter académico y didáctico, que permiten reforzar su aplicación práctica desde diferentes perspectivas. Entre ellos se encuentran algunas guías, vídeos y herramientas útiles de trabajo.
 ---
