@@ -1,4 +1,11 @@
 # <h1 align="center">📖RESUMEN DE CONTENIDOS
+La metodología SCRUM se asienta sobre el conocimiento tácito de las personas y sobre unos valores como la mejora o la atención continuas a la excelencia, entre otros. Sin embargo, para que esta funcione es necesario ser flexible y detectar que es lo que necesita cada empresa para generar un ambiente de motivación.
+
+SCRUM divide las responsabilidades en distintos roles (Propietario del producto, desarrolladores y SCRUM máster) y funciona gracias a artefactos que facilitan el desarrollo de los principios ágiles (Pila del producto, Pila del Sprint e Incremento). Además, nos propone dividir el trabajo en Sprints y realizar diferentes reuniones en las que estos son analizados.
+
+Existen técnicas que nos permiten flexibilizar SCRUM. El gráfico burn down se actualiza cada día y representa una estimación del trabajo pendiente. Por su parte, la estimación del póker se utiliza para conducir las reuniones en las que se estima el esfuerzo y la duración de las tareas. Otra de estas técnicas, es no tener en cuenta los puntos de historia ya que son relativos y dependen del contexto de cada equipo. Además, en equipos de alto rendimiento puede que no tenga sentido realizar una estimación (#NoEstimates).
+
+En la estimación de la pared los desarrolladores determinan la posición horizontal de cada nota según el tamaño de la historia y el propietario del producto determina la posición vertical según la prioridad. Existen otras alternativas como el método Kanban en el que el equipo posiciona las tareas sobre un tablero donde su ubicación determina su estado, el trabajo por parejas que alternan la ejecución y la supervisión o las técnicas a prueba de errores que impiden la producción de estos. Otras herramientas importantes que podemos destacar son el gráfico del producto o los diagramas en espina de pez y en árbol.
 
 # <h1 align="center">💬GLOSARIO DE TÉRMINOS
 
