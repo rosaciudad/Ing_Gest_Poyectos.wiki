@@ -10,40 +10,36 @@ En la **estimación de la pared** los desarrolladores determinan la posición ho
 ***
 
 # <h1 align="center">💬GLOSARIO DE TÉRMINOS
-***
 
+### **1. Desarrollo iterativo e incremental**
+Principio ágil por el que el producto final no se construye con un plan inicial detallado, sino que se arranca desde un «mínimo viable» sobre el que se van añadiendo incrementos en sucesivas iteraciones.
 
+### **2. Ritmo de trabajo sostenible**
+Principio ágil que busca evitar la Ley de Parkinson (el trabajo se expande hasta llenar el tiempo disponible) y la presión por descubrir retrasos demasiado tarde, manteniendo un ritmo constante y realista.
 
-### **1. Scrum**
-Marco de trabajo ágil basado en iteraciones cortas (sprints), equipos autogestionados y entrega incremental de valor. Sus prácticas solo funcionan si van alineadas con principios y valores que pongan a las personas en el centro.
+### **3. Operativa visible**
+Principio ágil según el cual la información se comparte con claridad para facilitar la colaboración, identificar impedimentos de forma temprana y permitir que todo el equipo conozca el estado del producto.
 
-### **2. Propietario del producto (Product Owner)**
-Rol responsable de gestionar y priorizar la pila del producto, representar al cliente y comunicar la visión para asegurar la entrega temprana y continua de valor.
+### **4. Cadencia y sincronización global**
+Principio aplicado cuando varios equipos trabajan en productos relacionados. Busca predecir la frecuencia de reuniones y entregas, por ejemplo sincronizando los sprints de los diferentes equipos.
 
-### **3. Scrum master**
-Rol que garantiza el funcionamiento del marco Scrum, modera las reuniones diarias, gestiona la resolución de impedimentos y mantiene el avance del equipo, especialmente útil cuando hay poca experiencia.
+### **5. Personas sobre procesos**
+Principio ágil que sostiene que la inteligencia colectiva del equipo y su conocimiento tácito son los responsables directos de la calidad del producto, por encima de los procesos establecidos.
 
-### **4. Desarrolladores**
-Equipo responsable de producir un incremento de valor en cada iteración, mantener un ritmo de trabajo sostenible y aplicar una mirada crítica para mejorar sus métodos y resultados.
+### **6. Propietario del producto (Product Owner)**
+Rol responsable de gestionar y priorizar la pila del producto, representar al cliente y comunicar su visión de forma clara al equipo para alinearlos hacia el mismo objetivo.
 
-### **5. Sprint**
-Iteración básica en Scrum: unidad de tiempo con duración fija (timebox) durante la cual se construye un incremento. Facilita la mejora continua, el ritmo sostenible y la cadencia de entregas.
+### **7. Pila del sprint (Sprint Backlog)**
+Artefacto que delimita el trabajo de un incremento (sprint). Es una herramienta de comunicación interna para el equipo, visible a todos, que permite conocer el estado del sprint de un vistazo.
 
-### **6. Pila del producto (Product Backlog)**
-Artefacto vivo que contiene y prioriza los requisitos. Permite asumir la variabilidad del entorno y centrar los esfuerzos en las historias de mayor valor según las circunstancias.
+### **8. Retrospectiva del sprint**
+Evento de Scrum donde el equipo analiza sus métodos de trabajo (no el producto), para decidir qué mantener, qué modificar y qué eliminar, con foco en la mejora continua.
 
-### **7. Incremento**
-Artefacto que representa una parte del producto terminada y lista para usarse al final de cada sprint. Permite comprobar si se está generando valor y marca el ritmo de avance.
+### **9. Kanban**
+Técnica de gestión visual de flujo continuo (sin sprints). Las tareas se colocan en un tablero con columnas (pendiente, en curso, terminado) y se limita el WIP (trabajo en proceso) para evitar cuellos de botella.
 
-### **8. Mejora continua**
-Principio ágil basado en reflexionar frecuentemente sobre los métodos de trabajo y los productos, cuestionando su efectividad y adaptándolos para optimizar resultados de forma progresiva.
-
-### **9. Entrega de valor**
-Principio ágil que consiste en entregar valor al cliente de forma temprana y continua, para lo cual es necesaria la colaboración directa del cliente y una visión compartida.
-
-### **10. Valores ágiles**
-Elementos culturales que potencian los resultados del trabajo con principios ágiles. Incluyen asertividad, valoración del talento, claridad, confianza, estructura desjerarquizada y propósito común. Sin ellos, las prácticas ágiles apenas dan fruto.
-
+### **10. Estimación de póquer**
+Técnica lúdica de planificación para estimar tareas. Cada participante usa cartas con valores (normalmente sucesión de Fibonacci) y las muestra simultáneamente, evitando discusiones circulares y alcanzando consensos rápidamente.
 ***
 
 # <h1 align="center">🔬DIAGRAMA CONCEPTUAL
