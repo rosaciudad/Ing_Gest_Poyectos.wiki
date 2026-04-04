@@ -26,8 +26,8 @@ Principio aplicado cuando varios equipos trabajan en productos relacionados. Bus
 ### **5. Personas sobre procesos**
 Principio ágil que sostiene que la inteligencia colectiva del equipo y su conocimiento tácito son los responsables directos de la calidad del producto, por encima de los procesos establecidos.
 
-### **6. Propietario del producto (Product Owner)**
-Rol responsable de gestionar y priorizar la pila del producto, representar al cliente y comunicar su visión de forma clara al equipo para alinearlos hacia el mismo objetivo.
+### **6. Valores organizativos**
+Elementos culturales que aceleran o frenan la agilidad. Incluyen asertividad, valoración del talento, claridad, confianza, estructura desjerarquizada y propósito común. Sin ellos, las prácticas ágiles apenas dan fruto.
 
 ### **7. Pila del sprint (Sprint Backlog)**
 Artefacto que delimita el trabajo de un incremento (sprint). Es una herramienta de comunicación interna para el equipo, visible a todos, que permite conocer el estado del sprint de un vistazo.
