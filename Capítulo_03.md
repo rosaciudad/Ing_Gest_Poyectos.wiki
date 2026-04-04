@@ -7,7 +7,44 @@ Existen técnicas que nos permiten **flexibilizar SCRUM**. El **gráfico burn do
 
 En la **estimación de la pared** los desarrolladores determinan la posición horizontal de cada nota según el tamaño de la historia y el propietario del producto determina la posición vertical según la prioridad. Existen otras alternativas como el **método Kanban** en el que el equipo posiciona las tareas sobre un tablero donde su ubicación determina su estado, el **trabajo por parejas** que alternan la ejecución y la supervisión o las **técnicas a prueba de errores** que impiden la producción de estos. Otras herramientas importantes que podemos destacar son el **gráfico del producto** o los **diagramas en espina de pez y en árbol.**
 
+***
+
 # <h1 align="center">💬GLOSARIO DE TÉRMINOS
+***
+
+
+
+### **1. Scrum**
+Marco de trabajo ágil basado en iteraciones cortas (sprints), equipos autogestionados y entrega incremental de valor. Sus prácticas solo funcionan si van alineadas con principios y valores que pongan a las personas en el centro.
+
+### **2. Propietario del producto (Product Owner)**
+Rol responsable de gestionar y priorizar la pila del producto, representar al cliente y comunicar la visión para asegurar la entrega temprana y continua de valor.
+
+### **3. Scrum master**
+Rol que garantiza el funcionamiento del marco Scrum, modera las reuniones diarias, gestiona la resolución de impedimentos y mantiene el avance del equipo, especialmente útil cuando hay poca experiencia.
+
+### **4. Desarrolladores**
+Equipo responsable de producir un incremento de valor en cada iteración, mantener un ritmo de trabajo sostenible y aplicar una mirada crítica para mejorar sus métodos y resultados.
+
+### **5. Sprint**
+Iteración básica en Scrum: unidad de tiempo con duración fija (timebox) durante la cual se construye un incremento. Facilita la mejora continua, el ritmo sostenible y la cadencia de entregas.
+
+### **6. Pila del producto (Product Backlog)**
+Artefacto vivo que contiene y prioriza los requisitos. Permite asumir la variabilidad del entorno y centrar los esfuerzos en las historias de mayor valor según las circunstancias.
+
+### **7. Incremento**
+Artefacto que representa una parte del producto terminada y lista para usarse al final de cada sprint. Permite comprobar si se está generando valor y marca el ritmo de avance.
+
+### **8. Mejora continua**
+Principio ágil basado en reflexionar frecuentemente sobre los métodos de trabajo y los productos, cuestionando su efectividad y adaptándolos para optimizar resultados de forma progresiva.
+
+### **9. Entrega de valor**
+Principio ágil que consiste en entregar valor al cliente de forma temprana y continua, para lo cual es necesaria la colaboración directa del cliente y una visión compartida.
+
+### **10. Valores ágiles**
+Elementos culturales que potencian los resultados del trabajo con principios ágiles. Incluyen asertividad, valoración del talento, claridad, confianza, estructura desjerarquizada y propósito común. Sin ellos, las prácticas ágiles apenas dan fruto.
+
+***
 
 # <h1 align="center">🔬DIAGRAMA CONCEPTUAL
 <img width="1204" height="714" alt="DIAGRAMA_02 drawio" src="https://github.com/user-attachments/assets/77bd8f4d-98d3-4a9a-9308-bd384e2495f5" />
