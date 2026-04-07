@@ -3,7 +3,7 @@
 Somos el equipo 1 de trabajo del Grupo 101 de la Universidad de Burgos del Grado de Ingeniería de la Salud. 
 
 Nombre de los participantes y referencia al usuario de Github:
-* Rosa Isabel Ciudad (rgc1022).
+* Rosa Isabel Ciudad (rosaciudad).
 * Claudia Fernández Ruiz (cfr1012).
 * Nieves García Morquillas (ngm1028).
 * Maroua Zaroual Houbbi (mzh1001).
